@@ -115,7 +115,7 @@ jobs:
   armor-checkers:
     if: ${{ inputs.enable-armor-checkers }}
     name: ARMOR Compatibility Checkers
-    uses: test-sshedge-org/test-armor-checkers/.github/workflows/armor-checker.yml@295980461be15a992f3d51f3a6090f579510fe05
+    uses: qualcomm/armor-checkers/.github/workflows/armor-checker.yml@99458225b8a1b681eaf5eb99b3688e7d67a82b45 # main (PR #29)
     with:
       armor-checker-options: ${{ inputs.armor-checker-options }}
     permissions:
